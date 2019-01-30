@@ -1,4 +1,4 @@
-![](https://github.com/RamosJorge/RealTimeGame/blob/master/TanksGame/Recursos/sample.png)## Home
+## Home
 # **Juego en Tiempo Real de Jorge Ramos Gil**
 ### **Fecha**: 30/Enero/2019
 ### **Curso**: 2018-2019
