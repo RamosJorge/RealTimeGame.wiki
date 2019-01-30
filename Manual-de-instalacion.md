@@ -1,0 +1,2 @@
+Para generar el ejecutable he hecho click derecho en el proyecto -> exportar -> java -> runnable java exe y tan solo con indicarle el nombre y el destino ya está creado.
+[Ejecutable](https://github.com/RamosJorge/RealTimeGame/blob/master/TanksGame/main.jar)
